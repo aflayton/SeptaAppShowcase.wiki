@@ -17,7 +17,7 @@ email : \<contact information for bug reports etc.>
 url : \<link to where your app can be accessed/downloaded>  
 imgUrl : \<local url to image file you uploaded>  
 platforms : \<supported platforms - Web, Android, iOS, and/or Desktop (comma separated)>  
-pricing : \<app's revenue model (if none, "Free" will suffice)>  
+pricing : \<app's revenue model - None, Ads, or Retail>  
 source : \<app's source distribution - Open, Partial, or Closed>  
 description : \<what does the app do?>  
 
